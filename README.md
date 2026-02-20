@@ -31,7 +31,7 @@ Build a clean, modern mobile app that supports:
 
 Backend lives in sibling folder:
 
-- `../nutrition-api`
+- `../goal-bite-api`
 
 ## Get Started
 

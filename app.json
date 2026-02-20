@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "nutrition-mobile-app",
-    "slug": "nutrition-mobile-app",
+    "name": "goal-bite-mobile-app",
+    "slug": "goal-bite-mobile-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "nutritionmobileapp",
+    "scheme": "goalbitemobileapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {

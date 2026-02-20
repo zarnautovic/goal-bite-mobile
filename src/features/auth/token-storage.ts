@@ -1,7 +1,7 @@
 import type { SessionTokens } from './types';
 
-const ACCESS_KEY = 'nutrition_access_token';
-const REFRESH_KEY = 'nutrition_refresh_token';
+const ACCESS_KEY = 'goal_bite_access_token';
+const REFRESH_KEY = 'goal_bite_refresh_token';
 
 let memoryTokens: SessionTokens | null = null;
 
