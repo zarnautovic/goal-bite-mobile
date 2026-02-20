@@ -1,50 +1,66 @@
-# Welcome to your Expo app 👋
+# Nutrition Mobile
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Mobile app for the Nutrition API.
 
-## Get started
+## Goal
 
-1. Install dependencies
+Build a clean, modern mobile app that supports:
 
-   ```bash
-   npm install
-   ```
+- auth (register/login)
+- food lookup by barcode
+- manual food creation (without barcode)
+- meal logging with food/recipe items
+- basic progress views
 
-2. Start the app
+## Planned Stack
 
-   ```bash
-   npx expo start
-   ```
+- React Native + Expo
+- TanStack Query
+- React Hook Form + Zod
+- Expo SecureStore for tokens
 
-In the output, you'll find options to open the app in a
+## Project Docs
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- `docs/app-scope.md`
+- `docs/user-flows.md`
+- `docs/api-integration.md`
+- `docs/ui-plan.md`
+- `docs/backlog.md`
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## API Project
 
-## Get a fresh project
+Backend lives in sibling folder:
 
-When you're ready, run:
+- `../nutrition-api`
+
+## Get Started
+
+1. Install dependencies:
 
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. Configure env:
 
-## Learn more
+```bash
+cp .env.example .env
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+Set `EXPO_PUBLIC_API_BASE_URL`:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- iOS simulator: `http://localhost:8080`
+- Android emulator: `http://10.0.2.2:8080`
+- real phone: `http://<your-lan-ip>:8080`
 
-## Join the community
+3. Start app:
 
-Join our community of developers creating universal apps.
+```bash
+npx expo start
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+4. Open on:
+
+- iOS simulator
+- Android emulator
+- Expo Go on real device
